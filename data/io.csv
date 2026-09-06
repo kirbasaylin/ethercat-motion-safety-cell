@@ -1,0 +1,14 @@
+tag,direction,type,description
+Enable,IN,BOOL,Operator enable
+Home,IN,BOOL,Home request
+Move,IN,BOOL,Move request
+Reset,IN,BOOL,Reset request
+NetworkHealthy,IN,BOOL,EtherCAT diagnostic abstraction
+EncoderHealthy,IN,BOOL,Encoder diagnostic abstraction
+SafetyPermissive,IN,BOOL,Separate safety system diagnostic
+PowerHealthy,IN,BOOL,Power health abstraction
+HomeDone,IN,BOOL,Combined motion adapter feedback
+MoveDone,IN,BOOL,Combined motion adapter feedback
+MotionError,IN,BOOL,Combined motion adapter error
+HomeExecute,OUT,BOOL,Home adapter request
+MoveExecute,OUT,BOOL,Move adapter request

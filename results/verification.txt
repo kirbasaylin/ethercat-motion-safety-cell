@@ -1,0 +1,16 @@
+Local Python verification | 2026-09-05
+Python 3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]
+Command: python -m unittest discover -s tests -v
+
+test_all_injected_faults_disable_same_scan (test_model.MotionTests.test_all_injected_faults_disable_same_scan) ... ok
+test_deterministic_trace (test_model.MotionTests.test_deterministic_trace) ... ok
+test_following_error_trip (test_model.MotionTests.test_following_error_trip) ... ok
+test_move_requires_home (test_model.MotionTests.test_move_requires_home) ... ok
+test_parameter_validation (test_model.MotionTests.test_parameter_validation) ... ok
+test_reset_does_not_restart (test_model.MotionTests.test_reset_does_not_restart) ... ok
+test_two_axis_endpoint_and_path (test_model.MotionTests.test_two_axis_endpoint_and_path) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.310s
+
+OK

@@ -1,0 +1,38 @@
+{
+  "nominal": {
+    "max_following_error_mm": 2.9209311104245472,
+    "synthetic_period_mean_us": 1000.0431887683027,
+    "synthetic_period_peak_to_peak_us": 19.994755094052607,
+    "fault_onset_state": "MOVE",
+    "final_state": "READY"
+  },
+  "network_ok": {
+    "max_following_error_mm": 2.91963976410797,
+    "synthetic_period_mean_us": 1000.0431887683027,
+    "synthetic_period_peak_to_peak_us": 19.994755094052607,
+    "fault_onset_state": "FAULT",
+    "final_state": "READY"
+  },
+  "encoder_ok": {
+    "max_following_error_mm": 2.91963976410797,
+    "synthetic_period_mean_us": 1000.0431887683027,
+    "synthetic_period_peak_to_peak_us": 19.994755094052607,
+    "fault_onset_state": "FAULT",
+    "final_state": "READY"
+  },
+  "safety_ok": {
+    "max_following_error_mm": 2.91963976410797,
+    "synthetic_period_mean_us": 1000.0431887683027,
+    "synthetic_period_peak_to_peak_us": 19.994755094052607,
+    "fault_onset_state": "FAULT",
+    "final_state": "READY"
+  },
+  "power_ok": {
+    "max_following_error_mm": 2.91963976410797,
+    "synthetic_period_mean_us": 1000.0431887683027,
+    "synthetic_period_peak_to_peak_us": 19.994755094052607,
+    "fault_onset_state": "FAULT",
+    "final_state": "READY"
+  },
+  "evidence": "Synthetic timing stimulus, not EtherCAT jitter or DC measurements"
+}
