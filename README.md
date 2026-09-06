@@ -59,3 +59,7 @@ when an actual TwinCAT runtime and drives are available.
 The ST draft expects a motion adapter to supply both-axis Done/Error feedback. NC axis
 configuration, command timeouts, coordinated-motion integration and TwinSAFE logic remain
 open. See the [references](docs/REFERENCES.md) for the vendor documentation.
+
+## Next revision
+
+[Proposed parameters and regression plan](docs/REQUIREMENTS.md). These targets are separate from the current model results.
